@@ -3,10 +3,120 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character interaction — pending</title>
+  
+  <title>Amina's Bio-Innovation Discovery</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+
 </head>
+
 <body>
-  <h1>Character Activity/Mission Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
+
+<!--Header-->
+<header>
+ <h1>Amina - The Nature Scientist</h1>
+
+ <!--Main Navigation-->
+
+<nav aria-label="Main navigation">
+
+<a href="index.html">Home</a>
+<a href="story.html">Her Story</a>
+<a href="interactive.html" aria-current="page">Discovery Lab</a>
+
+</nav>
+</header>
+
+<!--Main Content-->
+
+<main>
+<!--Discovery lab Introduction-->
+<section id="lab-introduction">
+
+<h2>Amina's Bio-Innovation Discovery Lab</h2>
+
+<p>
+Welcome to Amina's Discovery Lab!
+Explore scientific missions inspired by nature,
+beneficial microorganisms and sustainable agriculture.
+</p>
+
+<p>
+Enter your nickname below to begin your discovery journey.
+</p>
+
+</section>
+
+<!--Visitor Form-->
+
+<section id="visitor-form">
+
+<h2>Join the Discovery</h2>
+
+<form id="discoveryForm" novalidate>
+
+<label for="nickname">Your nickname:</label>
+
+<input
+type="text"
+id="nickname"
+name="nickname"
+placeholder="Enter your nickname">
+
+<label for="titleSearch">Search missions by title (optional):</label>
+
+<input
+type="text"
+id="titleSearch"
+name="titleSearch"
+placeholder="For example: soil or water">
+
+<button type="submit">Start Exploring</button>
+
+</form>
+<p id="greeting" aria-live="polite"></p>
+<p id="feedback" aria-live="polite"></p>
+
+</section>
+
+<!--Scientific Missions-->
+ <section
+id="mission-lab"
+data-soil-microbes-image="assets/images/SecretLifeofSoilMicrobes.jpeg"
+data-soil-regeneration-image="assets/images/RestoringSoilThroughMicrobe.jpeg"
+data-water-conservation-image="assets/images/NatureWaterManagementStrategies.jpeg"
+>
+
+<h2>Explore Amina's Scientific Missions</h2>
+
+<p>
+Discover three research missions exploring
+biological innovation and nature-inspired solutions.
+</p>
+
+<p id="resultCount" aria-live="polite">
+Three missions available.
+</p>
+
+<!-- JavaScript will display the mission results here -->
+<div id="missionResults">
+
+</div>
+</section>
+
+</main>
+<!--Footer-->
+<footer>
+<p>
+Amina - The Nature Scientist | Fictional Educational Project
+</p>
+
+<p>
+  Visual credits: Images generated using OpenAI's AI image-generation tools.
+</p>
+</footer>
+ 
 </body>
+
 </html>

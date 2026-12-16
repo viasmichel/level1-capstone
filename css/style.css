@@ -1,1 +1,362 @@
 /* Shared character-site stylesheet. Implementation pending for Week 8. */
+
+/* =========================================
+   AMINA - THE NATURE SCIENTIST
+   SHARED WEBSITE STYLESHEET
+========================================= */
+
+
+/* 1. GENERAL PAGE SETTINGS */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #f5f8f3;
+}
+
+
+/* 2. HEADER */
+
+header {
+  background-color: #245b3a;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+header h1 {
+  margin: 0 0 15px;
+  font-size: 30px;
+}
+
+
+/* 3. MAIN NAVIGATION */
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background-color: #d8a84e;
+  color: #243528;
+}
+
+
+/* 4. MAIN CONTENT */
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+  color: #245b3a;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+section p {
+  margin-bottom: 15px;
+}
+
+
+/* 5. IMAGES ON HOME AND STORY PAGES */
+
+main section img {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  max-height: 350px;
+  height: auto;
+  object-fit: cover;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+
+
+/* 6. DISCOVERY LAB INTRODUCTION */
+
+#lab-introduction {
+  text-align: center;
+}
+
+#lab-introduction h2 {
+  font-size: 28px;
+}
+
+
+/* 7. VISITOR FORM */
+
+#visitor-form {
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#discoveryForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#discoveryForm label {
+  font-weight: bold;
+  color: #245b3a;
+}
+
+#discoveryForm input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+#discoveryForm input:focus {
+  outline: 2px solid #d8a84e;
+  border-color: #245b3a;
+}
+
+#discoveryForm button {
+  background-color: #245b3a;
+  color: white;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#discoveryForm button:hover {
+  background-color: #39784e;
+}
+
+
+/* 8. GREETING AND FEEDBACK */
+
+#greeting {
+  color: #245b3a;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+#feedback {
+  color: #a33b32;
+  font-weight: bold;
+}
+
+
+/* 9. MISSION RESULTS AREA */
+
+#missionResults {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+  align-items: start;
+}
+
+
+/* 10. INDIVIDUAL MISSION CARDS */
+
+.mission-card {
+  background-color: #f5f8f3;
+  border: 1px solid #dce6d9;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.mission-card h3 {
+  color: #245b3a;
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.mission-card p {
+  margin: 8px 0;
+}
+
+
+/* 11. MISSION IMAGES */
+
+.mission-image {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: 190px;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 auto 15px;
+  border-radius: 8px;
+}
+
+
+/* 12. MISSION RESULT COUNTER */
+
+#resultCount {
+  color: #245b3a;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+/* 13. LINKS */
+
+main a {
+  color: #245b3a;
+  font-weight: bold;
+}
+
+main a:hover {
+  color: #b27b24;
+}
+
+
+/* 14. LISTS */
+
+section ul {
+  padding-left: 25px;
+}
+
+section li {
+  margin-bottom: 10px;
+}
+
+
+/* 15. FOOTER */
+
+footer {
+  background-color: #245b3a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 35px;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+/* 16. TABLET AND MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  main {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  section h2 {
+    font-size: 21px;
+  }
+
+  #missionResults {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-card {
+    max-width: 100%;
+  }
+
+  .mission-image {
+    max-width: 100%;
+    height: 200px;
+  }
+
+  main section img {
+    max-height: 280px;
+  }
+
+}
+
+
+/* 17. SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+  header {
+    padding: 20px 12px;
+  }
+
+  header h1 {
+    font-size: 21px;
+  }
+
+  nav {
+    gap: 5px;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  #lab-introduction h2 {
+    font-size: 23px;
+  }
+
+  .mission-image {
+    height: 180px;
+  }
+
+}
+
+/* AMINA'S HOME PAGE PORTRAIT */
+
+.amina-portrait {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
